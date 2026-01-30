@@ -16,3 +16,7 @@ The dataset contains customer travel attributes used to identify meaningful beha
 
 ## Outcome
 Distinct customer segments were identified and interpreted to support data-driven marketing and customer targeting strategies.
+
+## Insights
+The clustering analysis revealed distinct customer segments with varying travel behviours.
+Some clusters represented highly engaged customers with frequent travel activity, while others reflected low-engagement and occassional travelers. These insights can be used to tailor marketing strategies, personalise offers and improve customer targeting.
